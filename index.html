@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Росатом — Энергия Будущего | Интерактивный Портал</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="decor-glow-1"></div>
+
+    <header>
+        <div class="logo">
+            ROSATOM<span>.</span>TECH
+        </div>
+        <div class="header-controls">
+            <ul class="nav-links">
+                <li><a href="#stats">Статистика</a></li>
+                <li><a href="#vver">ВВЭР-1200</a></li>
+                <li><a href="#ecology">Экология</a></li>
+                <li><a href="#geography">Проекты</a></li>
+                <li><a href="#simulation">Симулятор</a></li>
+            </ul>
+            <button class="theme-toggle-btn" onclick="toggleTheme()">
+                🌓 <span id="theme-btn-text">Светлая тема</span>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-layout">
+            <div class="hero-content">
+                <div class="hero-tag">Технологический Лидер 2026</div>
+                <h1>Управляй чистой энергией будущего</h1>
+                <p>Росатом создает безопасные технологии завтрашнего дня. Ознакомьтесь с актуальными достижениями корпорации и попробуйте себя в роли оператора реактора ВВЭР-1200 на интерактивном пульте.</p>
+                <a href="#simulation" class="btn btn-game">Запустить симулятор</a>
+            </div>
+            <div class="hero-image-container">
+                <img src="ROSATOM.jpg" alt="ROSATOM" class="user-custom-img">
+            </div>
+        </div>
+    </section>
+
+    <section class="stats" id="stats">
+        <div class="section-title">
+            <h2>Глобальные масштабы</h2>
+            <p>Актуальные операционные показатели Госкорпорации «Росатом»</p>
+        </div>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-num">33</div>
+                <div class="stat-label">Энергоблока стабильно вырабатывают чистую энергию в РФ</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">29,8 ГВт</div>
+                <div class="stat-label">Суммарная установленная мощность АЭС России</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">> 218 млрд</div>
+                <div class="stat-label">кВт·ч электроэнергии выработано по итогам года</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">3,33 трлн</div>
+                <div class="stat-label">Рублей составляет актуальная консолидированная выручка</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reactor-info" id="vver">
+        <div class="info-layout">
+            <div class="reactor-image">
+                <img src="VVER-1200.jpg" alt="Реактор ВВЭР-1200" class="user-custom-img">
+            </div>
+            <div class="reactor-text">
+                <h3>Флагманский реактор <span class="glossary-term" data-term="ВВЭР-1200">ВВЭР-1200</span></h3>
+                <p>Реактор поколения «3+» представляет собой вершину эволюционного развития двухконтурных ядерных установок с водой под давлением. Он объединяет экономическую эффективность и беспрецедентный уровень безопасности.</p>
+                <ul class="feature-list">
+                    <li class="feature-item">
+                        <span class="feature-icon">✓</span>
+                        <span><strong><span class="glossary-term" data-term="Ловушка расплава">Ловушка расплава</span>:</strong> Уникальное пассивное устройство локализации на случай тяжелой аварии.</span>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon">✓</span>
+                        <span><strong>Автономия 72 часа:</strong> Системы безопасности работают без внешнего электроснабжения и персонала.</span>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon">✓</span>
+                        <span><strong>Двойной <span class="glossary-term" data-term="Контейнмент">контейнмент</span>:</strong> Удерживает радиоактивные вещества внутри и выдерживает падение самолета.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="ecology-section" id="ecology">
+        <div class="section-title">
+            <h2>Зелёный стандарт и Экология</h2>
+            <p>Вклад атомной энергетики в сохранение климата планеты</p>
+        </div>
+        <div class="ecology-grid">
+            <div class="eco-card">
+                <div class="eco-icon">🌿</div>
+                <h4>Сокращение выбросов CO₂</h4>
+                <p>Российские АЭС ежегодно предотвращают выброс более 100 млн тонн парниковых газов, обеспечивая сохранение "зеленых легких" страны.</p>
+            </div>
+            <div class="eco-card">
+                <div class="eco-icon">💧</div>
+                <h4>Защита водных ресурсов</h4>
+                <p>Использование замкнутых систем охлаждения минимизирует забор пресной воды из природных водоемов и защищает речные экосистемы.</p>
+            </div>
+            <div class="eco-card">
+                <div class="eco-icon">♻️</div>
+                <h4>Замкнутый топливный цикл</h4>
+                <p>Разработка технологий реакторов на быстрых нейтронах позволяет повторно использовать <span class="glossary-term" data-term="ОЯТ">ОЯТ</span>, снижая количество радиоактивных отходов.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="geography-section" id="geography">
+        <div class="section-title">
+            <h2>Мировой технологический экспорт</h2>
+            <p>Доля Росатома на глобальном рынке сооружения АЭС за рубежом</p>
+        </div>
+        <div class="geo-layout">
+            <div class="geo-text">
+                <h3>Лидерство на мировом рынке</h3>
+                <p>Росатом занимает <strong>1-е место в мире</strong> по величине портфеля зарубежных проектов. Ведется проектирование и сооружение десятков энергоблоков в различных точках планеты.</p>
+                <div class="mini-legend">
+                    <div class="legend-item"><span class="dot ru"></span> Россия (Внутренний рынок)</div>
+                    <div class="legend-item"><span class="dot export"></span> Экспортные контракты</div>
+                </div>
+            </div>
+            <div class="geo-chart-container">
+                <div class="chart-title">Портфель заказов на сооружение блоков АЭС (шт)</div>
+
+                <div class="bar-chart">
+                    <div class="bar-row">
+                        <div class="bar-name">Росатом (РФ + Экспорт)</div>
+                        <div class="bar-wrapper">
+                            <div class="bar-fill" style="width: 85%; background: linear-gradient(90deg, #0072FF, #00E5FF);">39 блоков</div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-name">Westinghouse (США)</div>
+                        <div class="bar-wrapper">
+                            <div class="bar-fill" style="width: 28%; background: #475569;">12 блоков</div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-name">Framatome / EDF (Франция)</div>
+                        <div class="bar-wrapper">
+                            <div class="bar-fill" style="width: 18%; background: #475569;">8 блоков</div>
+                        </div>
+                    </div>
+                    <div class="bar-row">
+                        <div class="bar-name">KHNP (Южная Корея)</div>
+                        <div class="bar-wrapper">
+                            <div class="bar-fill" style="width: 14%; background: #475569;">6 блоков</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="game-section" id="simulation">
+        <div class="game-container" id="gameContainer">
+            <div class="game-header">
+                <h2>Пульт Управления ВВЭР-1200</h2>
+                <p>Держите показатели температуры и давления в норме с помощью регуляторов</p>
+            </div>
+
+            <div class="sim-instructions">
+                <div class="inst-title">📋 Краткая инструкция оператора:</div>
+                <ul class="inst-list">
+                    <li><strong>Цель:</strong> удерживать Температуру в пределах 280–350 °C и Давление в пределах 12–17 МПа.</li>
+                    <li><strong>Стержни <span class="glossary-term" data-term="СУЗ">СУЗ</span>:</strong> опускание (ближе к 100%) снижает нагрев реактора. Подъем (ближе к 0%) повышает температуру.</li>
+                    <li><strong>Насосы <span class="glossary-term" data-term="ГЦН">ГЦН</span>:</strong> увеличение охлаждения (ближе к 100%) активно снижает температуру и давление.</li>
+                    <li><strong>Кнопка <span class="glossary-term" data-term="АЗ-5">АЗ-5</span>:</strong> мгновенный сброс всех поглощающих стержней и включение насосов на максимум для экстренного тушения.</li>
+                    <li>При превышении критических параметров (450 ℃ или 23 МПа) произойдет <strong>мелтдаун</strong> (расплав зоны).</li>
+                </ul>
+            </div>
+
+            <div class="workspace-wrapper">
+                <div class="simulation-overlay" id="simOverlay">
+                    <div class="overlay-content" id="overlayContent">
+                        <h3>СИСТЕМА ГОТОВА К ЗАПУСКУ</h3>
+                        <p>Инициируйте запуск главного циркуляционного контура и систем СУЗ реактора.</p>
+                        <button class="btn btn-start" onclick="startSimulation()">ЗАПУСТИТЬ ЭНЕРГОБЛОК</button>
+                    </div>
+                </div>
+
+                <div class="panel-top-bar">
+                    <span class="status-indicator"><span class="status-dot" id="statusDot"></span> Система: <span id="statusText">ОЖИДАНИЕ</span></span>
+                    <button class="btn-stop" id="stopSimBtn" onclick="stopSimulation()" disabled>✖ Завершить симуляцию</button>
+                </div>
+
+                <div class="workspace">
+                    <div class="panel">
+                        <div class="panel-title">Реакторное отделение</div>
+
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <span>ТЕМПЕРАТУРА АКТИВНОЙ ЗОНЫ</span>
+                                <span id="tempPercent">55%</span>
+                            </div>
+                            <div class="metric-value" id="tempVal">310.2<span class="metric-unit">°C</span></div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" id="tempBar" style="width: 55%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <span>ДАВЛЕНИЕ В 1-м КОНТУРЕ</span>
+                                <span id="pressPercent">62%</span>
+                            </div>
+                            <div class="metric-value" id="pressVal">15.70<span class="metric-unit">МПа</span></div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" id="pressBar" style="width: 62%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="control-group">
+                            <label class="control-label">ПОЛОЖЕНИЕ СТЕРЖНЕЙ СУЗ: <span id="rodsVal" style="color:var(--accent-cyan);">50%</span></label>
+                            <div class="slider-container">
+                                <input type="range" id="rodsSlider" min="0" max="100" value="50" disabled>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="panel" style="text-align: center;">
+                        <div class="panel-title">Визуализация активной зоны</div>
+                        <div class="core-visualizer">
+                            <div class="warning-overlay" id="warningOverlay"></div>
+                            <div class="reactor-core-game">
+                                <div class="core-glow" id="coreGlow"></div>
+                            </div>
+                        </div>
+                        <div class="az5-container">
+                            <button class="btn-az5" id="az5Btn" onclick="triggerAZ5()" disabled>АЗ-5</button>
+                            <div style="font-size: 13px; color: var(--accent-red); margin-top: 10px; font-weight: bold; letter-spacing: 1px;">АВАРИЙНАЯ ЗАЩИТА</div>
+                        </div>
+                    </div>
+
+                    <div class="panel">
+                        <div class="panel-title">Турбогенератор и сеть</div>
+
+                        <div class="metric-card">
+                            <div class="metric-header">
+                                <span>ГЕНЕРАЦИЯ ЭЛЕКТРИЧЕСТВА</span>
+                                <span id="powerPercent">80%</span>
+                            </div>
+                            <div class="metric-value" id="powerVal">960<span class="metric-unit">МВт</span></div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" id="powerBar" style="width: 80%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="control-group">
+                            <label class="control-label">МОЩНОСТЬ ГЦН (ОХЛАЖДЕНИЕ): <span id="pumpVal" style="color:var(--accent-cyan);">50%</span></label>
+                            <div class="slider-container">
+                                <input type="range" id="pumpSlider" min="0" max="100" value="50" disabled>
+                            </div>
+                        </div>
+
+                        <div class="control-group">
+                            <button class="btn-toggle" id="loadToggleBtn" onclick="toggleGridLoad()" disabled>СТАНДАРТНАЯ НАГРУЗКА</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel-title" style="margin-bottom: 10px; border: none;">Журнал событий энергоблока</div>
+            <div class="log-panel" id="logPanel">
+                <div class="log-entry">Система готова к первичному запуску. Контроль передан оператору.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 АО «Росэнергоатом». Все права защищены. Разработано в рамках практики.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
